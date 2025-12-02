@@ -1,0 +1,16 @@
+# Fichiers de compilation C++
+*.obj
+*.o
+*.exe
+*.dll
+
+# Dossiers de build (CLion / CMake)
+cmake-build-debug/
+cmake-build-release/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# Fichiers de configuration IDE (Optionnel mais recommandé)
+.idea/
+.vscode/
